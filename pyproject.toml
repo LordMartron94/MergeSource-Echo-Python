@@ -1,0 +1,54 @@
+[project]
+name = "Echo"
+version = "0.0.1"
+description = "Logging Library/Client built in Python"
+readme = "README.md"
+requires-python = ">=3.10"
+
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=61,<81", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["echo_client"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["echo*"]
+
+[tool.setuptools.package-data]
+echo = ["py.typed"]
+
+[tool.basedpyright]
+pythonVersion = "3.12"
+venvPath = "."
+venv = ".venv"
+typeCheckingMode = "standard"
+
+reportMissingImports = "warning"
+reportUndefinedVariable = "error"
+reportUnboundVariable = "error"
+reportRedeclaration = "warning"
+
+include = ["src"]
+exclude = [
+    "**/__pycache__",
+    ".venv",
+    "venv",
+    "venv_312",
+]
+
+extraPaths = [
+    "src",
+]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 120
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B"]
