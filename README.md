@@ -222,6 +222,8 @@ async task isolation, fields and spans, filters, recursion, provenance, exceptio
 reporting, file retention, and the standard logging bridge. The package includes
 `py.typed` for editor and type-checker support.
 
+--- 
+
 Built by Mr.Hoorn
 
 Contact: md.career@protonmail.com / office@mrhoorn.com
