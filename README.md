@@ -205,9 +205,7 @@ with Runtime(sinks=[TerminalSink()]) as runtime:
 and adds its logger name as a field. It maps standard logging levels to Echo's
 levels (custom levels 5 and 25 map to trace and notice). It does not install
 global handlers, exception hooks, or C-specific Nexus callbacks. Closing a handler
-does not close the runtime. The original draft's `echo_client` module re-exports
-the class names `EchoRuntime`, `EchoLoggingSystem`, `EchoLoggingSeverity`, and
-`EchoContext`; the functional API is the `echo` package shown above.
+does not close the runtime.
 
 ## Development
 
